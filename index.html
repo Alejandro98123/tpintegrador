@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Veterinaria</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar__inner">
+      <a class="brand" href="#">
+        <img src="images/logo.png" alt="VETonline" class="logo" />
+      </a>
+
+      <nav class="topbar__nav" aria-label="Principal">
+        <a href="#">Lorem</a>
+        <a href="#">Lorem</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page">
+    <section class="hero">
+      <div class="hero__stage">
+        <h1 class="hero__title">Bienvenidos!</h1>
+        <img src="images/animales.png" alt="Animales" class="hero__animals" />
+      </div>
+    </section>
+
+    <section class="pets">
+      <div class="section-shell">
+        <div class="pets__head">
+          <h2 class="section-title">Mascotas</h2>
+          <a href="#" class="btn btn--outline">INGRESAR MASCOTA</a>
+        </div>
+
+        <article class="form-card">
+          <form action="#" method="post" class="pet-form">
+            <div class="field field--radio">
+              <span class="field__label">Mascota*</span>
+              <div class="radio-group">
+                <label class="radio">
+                  <input type="radio" name="mascota" value="gato" />
+                  <span class="radio__mark"></span>
+                  <span class="radio__text">Gato</span>
+                </label>
+
+                <label class="radio">
+                  <input type="radio" name="mascota" value="perro" />
+                  <span class="radio__mark"></span>
+                  <span class="radio__text">Perro</span>
+                </label>
+              </div>
+            </div>
+
+            <div class="field">
+              <label class="field__label" for="nombre">Nombre*</label>
+              <input id="nombre" type="text" class="input" />
+            </div>
+
+            <div class="field">
+              <label class="field__label" for="apodo">Apodo*</label>
+              <input id="apodo" type="text" class="input" />
+            </div>
+
+            <div class="field">
+              <label class="field__label" for="edad">Edad aproximada*</label>
+              <input id="edad" type="number" class="input" />
+            </div>
+
+            <div class="field">
+              <label class="field__label" for="sexo">Sexo</label>
+              <input id="sexo" type="text" class="input" />
+            </div>
+
+            <div class="field">
+              <label class="field__label" for="descripcion">Descripción fisica*</label>
+              <input id="descripcion" type="text" class="input" />
+            </div>
+
+            <div class="field field--full">
+              <label class="field__label">Caracteristicas</label>
+
+              <div class="features-row">
+                <select class="select" aria-label="Característica">
+                  <option>Color principal</option>
+                  <option>Tamaño</option>
+                  <option>Tipo de pelo</option>
+                  <option>Otra</option>
+                </select>
+
+                <input
+                  type="text"
+                  class="input input--line"
+                  placeholder="Ingresar característica"
+                />
+
+                <button type="button" class="link-action">
+                  <span>+</span> Añadir caracteristica
+                </button>
+              </div>
+            </div>
+
+            <div class="field field--full">
+              <label class="field__label">Fotos</label>
+
+              <div class="photos-row">
+                <label class="file">
+                  <input type="file" />
+                  <span class="file__button">Seleccionar archivo</span>
+                  <span class="file__text">No se eligio archivo</span>
+                </label>
+
+                <button type="button" class="link-action link-action--right">
+                  <span>+</span> Añadir foto
+                </button>
+              </div>
+            </div>
+
+            <p class="note">Los campos marcados con (*) son obligatorios</p>
+
+            <div class="pet-form__actions">
+              <button type="submit" class="btn btn--solid">GUARDAR</button>
+            </div>
+          </form>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__inner">
+      <h2 class="footer__title">Contactanos</h2>
+      <p class="footer__text">
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed diam nonummy nibh
+        euismod tincidunt ut laoreet dolore magna aliquam erat volutpat. Ut wisi enim ad
+        minim veniam, quis nostrud exerci tation ullamcorper suscipit
+      </p>
+
+      <div class="contact-grid">
+        <div class="contact-item">
+          <img src="images/tel.svg" alt="" class="contact-item__icon" />
+          <div>
+            <h3>Teléfono</h3>
+            <p>+54 9 11 5162 0516</p>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <img src="images/mail.svg" alt="" class="contact-item__icon" />
+          <div>
+            <h3>Mail</h3>
+            <p>info@vetonline.com</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer__copy">
+        Copyright © 2026 Todos los derechos reservados. Realizado por Think B
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
